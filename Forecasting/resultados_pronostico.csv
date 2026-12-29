@@ -1,0 +1,8 @@
+,MAE,RMSE,Mejora MAE vs mejor base (%)
+Base: día anterior (l24),755.6,1597.8,0.0
+Base: semana anterior (l168),1055.1,1970.2,-39.6
+Base: promedio 7 días (m7),820.5,1447.9,-8.6
+Modelo directo (PML),670.7,1362.0,11.2
+Componentes (ENE+PER+CNG),673.5,1399.6,10.9
+Red neuronal (MLP),755.9,1406.2,-0.0
+Promedio árboles + red,682.9,1335.4,9.6
