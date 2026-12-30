@@ -6,3 +6,5 @@ Modelo directo (PML),670.7,1362.0,11.2
 Componentes (ENE+PER+CNG),673.5,1399.6,10.9
 Red neuronal (MLP),755.9,1406.2,-0.0
 Promedio árboles + red,682.9,1335.4,9.6
+Red recurrente (GRU),685.7,1376.3,9.2
+Promedio árboles + GRU,663.8,1352.8,12.1
